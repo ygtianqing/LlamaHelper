@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet --version)",
+      "Bash(dotnet build *)",
+      "Bash(nvidia-smi)",
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\PC\\\\AppData\\\\Local\\\\Temp\\\\read-gguf.ps1\")",
+      "Bash(taskkill //F //IM LlamaHelper.exe)",
+      "Bash(rm -rf bin obj)",
+      "Bash(./LlamaHelper.exe)",
+      "Bash(nvidia-smi --query-gpu=memory.used,utilization.gpu --format=csv)",
+      "Bash(nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv)",
+      "Bash(find /d -iname \"*.gguf\")",
+      "Read(//c/Users/PC/Downloads/**)",
+      "Bash(tasklist)",
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\PC\\\\AppData\\\\Local\\\\Temp\\\\read-gguf2.ps1\")"
+    ]
+  }
+}
